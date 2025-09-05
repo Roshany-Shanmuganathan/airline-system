@@ -1,0 +1,32 @@
+AIRLINE RESERVATION SYSTEM - DAILY REPORT
+Report generated on: 2025-09-05 17:11:07
+============================================================
+
+FLIGHT STATUS:
+Flight No.	Origin		Destination	Available Seats
+------------------------------------------------------------
+F101		Colombo		Chennai		5
+F102		Colombo		Delhi		2
+F103		Chennai		Colombo		4
+F104		Colombo		Singapore		7
+F105		Delhi		Colombo		6
+F201		Colombo		Male		10
+F202		Male		Colombo		8
+F203		Colombo		Bangkok		6
+F204		Bangkok		Colombo		7
+F205		Colombo		Kuala Lumpur		5
+F301		Colombo		Jaffna		15
+F302		Jaffna		Colombo		12
+F401		Colombo		Phuket		6
+F402		Phuket		Colombo		4
+
+BOOKINGS (2 total):
+Booking ID	Flight No.	Passenger	Date
+------------------------------------------------------------
+B0001	F102		Shalu		2025-09-05
+B0003	F402		Sujee		2025-09-05
+
+CANCELLATIONS (1 total):
+Cancel ID	Booking ID	Date
+------------------------------------------------------------
+C0001	B0002		2025-09-05
